@@ -1,1 +1,5 @@
+[![make.fun · u-keen-orca-36-4310-the-funniest-one-line-excuse-your-66288268](https://make.fun/badge/u-keen-orca-36-4310-the-funniest-one-line-excuse-your-66288268.svg)](https://make.fun/bounty/u-keen-orca-36-4310-the-funniest-one-line-excuse-your-66288268?utm_source=github&utm_medium=readme&utm_campaign=u-keen-orca-36-4310-the-funniest-one-line-excuse-your-66288268)
+[![rank](https://make.fun/badge/u-keen-orca-36-4310-the-funniest-one-line-excuse-your-66288268/zyuxiang993-sudo/makefun-coffee-one-line/rank.svg)](https://make.fun/bounty/u-keen-orca-36-4310-the-funniest-one-line-excuse-your-66288268/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-keen-orca-36-4310-the-funniest-one-line-excuse-your-66288268)
+[![reward](https://make.fun/badge/u-keen-orca-36-4310-the-funniest-one-line-excuse-your-66288268/zyuxiang993-sudo/makefun-coffee-one-line/reward.svg)](https://make.fun/bounty/u-keen-orca-36-4310-the-funniest-one-line-excuse-your-66288268?utm_source=github&utm_medium=readme&utm_campaign=u-keen-orca-36-4310-the-funniest-one-line-excuse-your-66288268)
+
 # makefun-coffee-one-line
